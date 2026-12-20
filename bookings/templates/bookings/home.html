@@ -1,0 +1,10 @@
+{% extends "bookings/base.html" %}
+{% block content %}
+<h2>Our menu</h2>
+{% for item in menu %}
+  <div class="card"><div><strong>{{ item.name }}</strong><br>{{ item.description }}</div><div class="price">{{ item.price_ft }} Ft</div></div>
+{% empty %}
+  <p>The menu is being updated — please call us.</p>
+{% endfor %}
+<p><a class="btn" href="{% url 'bookings:book' %}">Book a table</a></p>
+{% endblock %}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhaka Restaurant — Table Booking</title>
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;background:#fffaf3;color:#2a1a0d}
+  header{background:#14213D;color:#fff;padding:18px 24px}
+  header h1{margin:0;font-size:22px}
+  header nav a{color:#FCD9A0;margin-right:16px;text-decoration:none;font-weight:600}
+  main{max-width:820px;margin:0 auto;padding:24px}
+  .card{background:#fff;border:1px solid #ead9c3;border-radius:14px;padding:16px;margin:10px 0;display:flex;justify-content:space-between}
+  .price{font-weight:700;color:#b34700}
+  .btn{display:inline-block;background:#b34700;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+  .msg{background:#e7f6e7;border:1px solid #9ccc9c;padding:12px;border-radius:10px}
+  label{display:block;margin:12px 0 4px;font-weight:600}
+  input,textarea{width:100%;padding:10px;border:1px solid #d9c3a5;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Dhaka Restaurant</h1>
+  <nav><a href="{% url 'bookings:home' %}">Menu</a><a href="{% url 'bookings:book' %}">Book a table</a></nav>
+</header>
+<main>
+  {% for m in messages %}<p class="msg">{{ m }}</p>{% endfor %}
+  {% block content %}{% endblock %}
+</main>
+</body>
+</html>
