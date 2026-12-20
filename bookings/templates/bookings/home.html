@@ -1,6 +1,6 @@
 {% extends "bookings/base.html" %}
 {% block content %}
-<h2>Our menu</h2>
+<h2>Menu — prices include VAT</h2><p>Vegetable biryani 2,490 Ft · Chicken biryani 2,890 Ft · Kacchi (Fridays) 3,590 Ft. Students with ISIC: 10% off on weekdays.</p>
 {% for item in menu %}
   <div class="card"><div><strong>{{ item.name }}</strong><br>{{ item.description }}</div><div class="price">{{ item.price_ft }} Ft</div></div>
 {% empty %}

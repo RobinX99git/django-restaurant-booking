@@ -1,6 +1,6 @@
 {% extends "bookings/base.html" %}
 {% block content %}
-<h2>Book a table</h2>
+<h2>Book a table</h2><p>Tell us the day, time and how many people. We confirm by phone — for Friday kacchi, book before Thursday evening.</p>
 <form method="post">
   {% csrf_token %}
   {{ form.as_p }}
